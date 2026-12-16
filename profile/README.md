@@ -4,8 +4,8 @@
 
 **University of New Hampshire's Marine Energy Collegiate Competition Team**
 
-[![UNH](https://img.shields.io/badge/UNH-University%20of%20New%20Hampshire-003594?style=flat-square)](https://www.unh.edu/)
-[![MECC](https://img.shields.io/badge/Competition-MECC-0077B6?style=flat-square)](https://www.herox.com/marine-energy-collegiate-competition/)
+[![UNH](https://img.shields.io/badge/UNH-University%20of%20New%20Hampshire-003594?style=plastic)](https://www.unh.edu/)
+[![MECC](https://img.shields.io/badge/Competition-MECC-0077B6?style=plastic)](https://www.herox.com/marine-energy-collegiate-competition/)
 
 </div>
 
